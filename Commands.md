@@ -78,7 +78,7 @@ const config = {
 
 immersive(config);
 
-// Helpers are functions which are called during immersive setup
+// Helpers are functions which are called during Immersive's setup
 // and return an object/function that will be available in commands
 function db() {
   return {
