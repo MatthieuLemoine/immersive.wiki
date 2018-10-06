@@ -1,4 +1,4 @@
-- [Get Started](Get-Started)
+- [Getting Started](Get-Started)
 - [Commands](Commands)
 - [Configuration](Configuration)
 - [Command history](History)
