@@ -2,7 +2,7 @@
 
 Immersive is a framework for building immersive CLIs. 
 
-- [Getting Started](Get-Started)
+- [Getting Started](Getting-Started)
 - [Commands](Commands)
 - [Configuration](Configuration)
 - [Command history](History)
