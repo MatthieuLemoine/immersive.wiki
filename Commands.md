@@ -70,7 +70,22 @@ import { immersive } from 'immersive';
 const config = {
   // Path to the directory where commands are defined (required)
   commandsDirectory: path.join(__dirname, 'commands'),
+  // Will be accessible from commands as argument (optional)
+  helpers: {
+    db,
+  },
 };
 
 immersive(config);
+
+// Helpers are functions which are called during immersive setup
+// and return an object/function that will be available in commands
+function db() {
+  return {
+    get: id => database.users.get(id)
+  };
+}
 ```
+
+Those helpers are convenient because you don't have to import them in every command and also for another feature: [environments :arrow_right:](Environments).
+
