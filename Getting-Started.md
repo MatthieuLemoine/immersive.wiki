@@ -45,5 +45,5 @@ immersive(config);
 ```
 
 
-[Create a command](Commands)
+`commandsDirectory` you said ?  [:arrow_right:](Commands)
 
