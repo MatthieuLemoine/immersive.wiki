@@ -65,7 +65,7 @@ Commands are called with the following arguments:
 ### Helpers
 Immersive accepts a map of helpers that will be passed as arguments to the commands' action handler.
 ```javascript
-import { immersive } from 'immersive';
+import immersive from 'immersive';
 
 const config = {
   // Path to the directory where commands are defined (required)
