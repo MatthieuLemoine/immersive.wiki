@@ -1,7 +1,6 @@
 - [Getting Started](Getting-Started)
 - [Commands](Commands)
 - [Configuration](Configuration)
-- [Command history](History)
 - [Environments](Environments)
 - [REPL](REPL)
 - [Logger](Logger)
