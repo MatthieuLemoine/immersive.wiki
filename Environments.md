@@ -12,7 +12,7 @@ The right reference will be passed to your commands depending on the current env
 ## Define environments
 
 ```javascript
-import { immersive } from 'immersive';
+import immersive from 'immersive';
 
 const config = {
   // Will be accessible from commands as argument
@@ -46,7 +46,9 @@ function db(envConfig) {
 
 You can see in which environment your command will be executed directly in the prompt:
 
-[[env.png]]
+```
+matthieu:development >
+```
 
 ## Switching environment
 
