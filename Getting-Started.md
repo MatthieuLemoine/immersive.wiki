@@ -9,7 +9,7 @@ npm install immersive
 ## Usage
 
 ```javascript
-import { immersive } from 'immersive';
+import immersive from 'immersive';
 
 const config = {
   // A name that will be displayed on CLI start (optional)
