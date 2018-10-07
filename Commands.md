@@ -89,3 +89,15 @@ function db() {
 
 Those helpers are convenient because you don't have to import them in every command and also for another feature: [environments :arrow_right:](Environments).
 
+## Autocomplete
+
+You can use the tab key to autocomplete your command. ⚡️
+
+## History
+
+A history of the last commands is persisted automatically and can be accessed using the arrow keys (up and down) as in a normal shell.
+
+To purge this history:
+```
+history clear
+```
