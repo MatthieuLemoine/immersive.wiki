@@ -101,3 +101,13 @@ To purge this history:
 ```
 history clear
 ```
+
+## Built-in commands
+
+- `repl`: See [REPL](REPL)
+- `config list`: Display configuration
+- `config set <key> <value>`: Update configuration
+- `config get <key>`: Get configuration value
+- `history clear`: Clear history
+- `exit`: Exit CLI
+- `help`: Display help with the list of commands
